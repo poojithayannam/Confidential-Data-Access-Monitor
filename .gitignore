@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+instance/
+*.db
+
+# Node
+node_modules/
+frontend/dist/
+
+# Environment and secrets
+.env
+backend/.env
+
+# VS Code and OS files
+.vscode/*.local
+.DS_Store
+Thumbs.db
